@@ -16,7 +16,7 @@
 ## 快速开始
 
 ```powershell
-git clone <this-repo>
+git clone https://github.com/yanhualengleng/exdesktop-zhcn.git
 cd exdesktop-zhcn
 python relocalize.py
 ```
